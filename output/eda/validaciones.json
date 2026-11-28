@@ -1,0 +1,71 @@
+{
+  "dim_player_player_id_duplicados": 0,
+  "dim_club_club_id_duplicados": 0,
+  "dim_competition_competition_id_duplicados": 0,
+  "dim_date_date_key_duplicados": 0,
+  "dim_date_date_duplicados": 0,
+  "valuations_grain_duplicados": 0,
+  "matches_grain_duplicados": 0,
+  "events_grain_duplicados": 0,
+  "transfers_grain_duplicados": 0,
+  "labels_grain_duplicados": 0,
+  "labels_target_fuera_dominio_o_null": 0,
+  "valuations_valor_no_positivo_o_null": 1,
+  "rangos": {
+    "valuations": [
+      655695,
+      41494,
+      "2000-01-20",
+      "2026-06-12"
+    ],
+    "labels": [
+      450078,
+      37562,
+      "2004-10-04",
+      "2025-07-28",
+      61606
+    ],
+    "matches": [
+      1893351,
+      29505,
+      "2012-07-03",
+      "2026-06-28"
+    ],
+    "events": [
+      1274469,
+      74555,
+      "2006-06-09",
+      "2026-07-06"
+    ],
+    "transfers": [
+      175130,
+      23374,
+      "1993-07-01",
+      "2030-06-30"
+    ]
+  },
+  "semantica_null_partidos": {
+    "is_win_null": 0,
+    "is_starter_null": 137013,
+    "is_captain_null": 137013
+  },
+  "eventos_minute_menos_1": 17575,
+  "validacion_final": {
+    "base_etiquetada_filas": 450078,
+    "base_etiquetada_claves": 450078,
+    "base_gold_filas": 655695,
+    "target_offset_fuera_65": 0,
+    "asociaciones_sin_respuesta": 0,
+    "predictores_futuros_excluidos": true,
+    "columnas_futuras_solo_auditoria": [
+      "future_valuation_date",
+      "future_market_value_in_eur",
+      "proporcion_valor",
+      "variacion_futura_pct"
+    ],
+    "join_eventos_crudo_en_base": false,
+    "join_partidos_crudo_en_base": false,
+    "asociaciones_sin_cohorte": 0,
+    "asociaciones_sin_n_validos": 0
+  }
+}

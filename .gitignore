@@ -1,0 +1,30 @@
+# Entornos, cachés y archivos temporales de Python/Jupyter.
+/.venv/
+/.jupyter_local/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.csv
+*.parquet
+
+# CSV locales grandes. Se conservan con estos nombres para ejecutar el EDA.
+/fact_match_event.csv
+/fact_player_match.csv
+/obt_football_events.csv
+/modelo_etiquetado(1).csv
+/modelo_etiquetado.csv
+
+# Intermedios reproducibles. Las tablas resumen y las figuras siguen disponibles para Git.
+/output/eda/intermedios/
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp/
+duckdb_tmp/
+
+# Los generadores escriben estas copias en la raíz durante una ejecución local.
+# Los notebooks de entrega están en EDA jupiternotebooks/.
+/EDA.ipynb
+/EDA_2.ipynb
+/EDA_3.ipynb
+/EDA_4.ipynb

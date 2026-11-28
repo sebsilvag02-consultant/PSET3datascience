@@ -1,0 +1,59 @@
+{
+  "seed": 20261127,
+  "future_months": 12,
+  "future_tolerance_days": 65,
+  "history_tolerance_days": 90,
+  "proxy_max_age_days": 365,
+  "proxy_snapshot_frequency": "month_start",
+  "bootstrap_replicates": 200,
+  "min_rows_precision": 100,
+  "min_players_precision": 30,
+  "min_class_precision": 10,
+  "evaluation_fraction_unique_dates": 0.2,
+  "economic_percentiles": [
+    0,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    0.975,
+    0.99,
+    1.0
+  ],
+  "economic_percentiles_p995": [
+    0,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    0.975,
+    0.99,
+    0.995,
+    1.0
+  ],
+  "kmeans_clusters": 7,
+  "paths": {
+    "dim_player": "dim_player.csv",
+    "dim_club": "dim_club.csv",
+    "dim_competition": "dim_competition.csv",
+    "dim_date": "dim_date.csv",
+    "fact_player_valuation": "fact_player_valuation.csv",
+    "fact_player_match": "fact_player_match.csv",
+    "fact_match_event": "fact_match_event.csv",
+    "fact_transfer": "fact_transfer.csv",
+    "labels": "modelo_etiquetado(1).csv"
+  },
+  "versions": {
+    "python": "3.12.13",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "duckdb": "2.0.1",
+    "scipy": "1.18.1"
+  },
+  "root": "C:\\Users\\sebas\\OneDrive\\Desktop\\Universidad\\7 Septimo año\\13 Duodecimotercer semestre\\Ciencia de datos\\PSET3datascience",
+  "nota_snapshot_proxy": "El corte efectivo es el primer día del mes y siempre es anterior o igual a t; las contribuciones usan valoraciones estrictamente anteriores al corte.",
+  "evaluation_start": "2021-03-22",
+  "maturity_rule": "future_valuation_date < evaluation_start",
+  "frozen_calibration": "2021-01-01",
+  "economic_calibration_rule": "inicio de cada año en desarrollo; última versión permitida congelada en evaluación"
+}

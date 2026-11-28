@@ -1,0 +1,79 @@
+{
+  "objetivo": "target_depreciacion_40",
+  "semilla": 20261127,
+  "features": [
+    "age_completed",
+    "log_market_value",
+    "log_market_value_lag12m",
+    "log_valuation_change_12m",
+    "history_py_asof_age_days",
+    "n_matches_cur",
+    "n_matches_prev",
+    "minutes_total_cur",
+    "minutes_total_delta",
+    "days_since_last_match",
+    "goals_per90_cur",
+    "assists_per90_cur",
+    "win_rate_cur",
+    "starter_rate_cur",
+    "yellow_cards_total_cur",
+    "red_cards_total_cur",
+    "n_transfers_cur",
+    "n_transfers_prev",
+    "days_since_last_transfer",
+    "club_log_ex_player_cur",
+    "competition_log_ex_player_cur",
+    "club_log_ex_player_change",
+    "club_changed_asof",
+    "competition_changed_asof"
+  ],
+  "ganador_en_validacion": "catboost",
+  "umbrales": {
+    "regresion_logistica": 0.15967441858729747,
+    "arbol_decision": 0.14497041420118342,
+    "catboost": 0.16490790833840108,
+    "red_neuronal": 0.16006974945748909
+  },
+  "modelos": {
+    "regresion_logistica": {
+      "C": 0.1
+    },
+    "arbol_decision": {
+      "max_depth": 12,
+      "min_samples_leaf": 300
+    },
+    "catboost": {
+      "depth": 5,
+      "learning_rate": 0.07,
+      "max_iter": 450,
+      "arboles_elegidos": 28
+    },
+    "red_neuronal": {
+      "epoca": 24,
+      "learning_rate": 0.0075,
+      "capas_ocultas": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "activacion": "sigmoide",
+      "inicializacion": "ortogonal centrada"
+    }
+  },
+  "prevalencia_entrenamiento": 0.12697254799269275,
+  "bootstrap_por_jugador": 120,
+  "versiones": {
+    "python": "3.12.13",
+    "scikit-learn": "1.9.1",
+    "catboost": "1.2.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "duckdb": "2.0.1",
+    "joblib": "1.6.0"
+  }
+}

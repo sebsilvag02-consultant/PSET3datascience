@@ -1,0 +1,21 @@
+{
+  "violaciones": {
+    "claves_duplicadas": 0,
+    "etiquetas_invalidas": 0,
+    "horizontes_invalidos": 0,
+    "valores_base_invalidos": 0,
+    "historial_fuera_de_corte": 0,
+    "partidos_fuera_de_corte": 0,
+    "transferencias_fuera_de_corte": 0,
+    "snapshots_fuera_de_corte": 0,
+    "contribuciones_proxy_fuera_de_corte": 0,
+    "valor_en_t_difiere_gold": 0
+  },
+  "corte_validacion": "2019-01-01",
+  "corte_prueba": "2021-03-22",
+  "ultima_valoracion_gold": "2026-06-12",
+  "cierre_etiqueta": "t + 12 meses calendario + 65 días",
+  "max_cierre_entrenamiento": "2018-12-31",
+  "max_cierre_validacion": "2021-03-21",
+  "max_cierre_prueba": "2026-06-12"
+}
